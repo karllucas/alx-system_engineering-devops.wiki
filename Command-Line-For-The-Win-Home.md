@@ -1,29 +1,29 @@
 Welcome to the alx-system_engineering-devops wiki!
 
-# Command line for the win Tasks
+## Command line for the win Tasks
 
 
-## 0. First 九 tasks - Complete the first 9 tasks.
+### 0. First 九 tasks - Complete the first 9 tasks.
 
-### JPEG
+#### JPEG
 ![0-first_9_tasks jpeg](http://sitebeta.creativekarl.tech/wp-content/uploads/2022/07/First-九-tasks.jpeg)
-### PNG
+#### PNG
 ![0-first_9_tasks png](http://sitebeta.creativekarl.tech/wp-content/uploads/2022/07/0-first_9_tasks.png)
 
 
-## 1. Reach חי completed tasks - Complete the 9 next tasks, getting to 18 total.
+### 1. Reach חי completed tasks - Complete the 9 next tasks, getting to 18 total.
 
-### JPEG
+#### JPEG
 ![2-next_9_tasks jpeg](http://sitebeta.creativekarl.tech/wp-content/uploads/2022/07/Reach-the-perfect-cube-27.jpeg)
-### PNG
+#### PNG
 ![2-next_9_tasks png](http://sitebeta.creativekarl.tech/wp-content/uploads/2022/07/2-next_9_tasks.png.png)
 
 
 ### 2. Reach the perfect cube, 27 - Complete the 9 next tasks, getting to 27 total.
 
-### JPEG
+#### JPEG
 ![2-next_9_tasks jpeg](http://sitebeta.creativekarl.tech/wp-content/uploads/2022/07/Reach-the-perfect-cube-27.jpeg)
-### PNG
+#### PNG
 ![2-next_9_tasks png](http://sitebeta.creativekarl.tech/wp-content/uploads/2022/07/2-next_9_tasks.png.png)
 
 
