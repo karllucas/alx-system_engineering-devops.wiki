@@ -1,6 +1,6 @@
 Welcome to the alx-system_engineering-devops wiki!
 
-## Command line for the win Tasks
+## Command Line Tasks
 
 
 ### 0. First 九 tasks - Complete the first 9 tasks.
